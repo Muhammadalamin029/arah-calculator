@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Arah Calculator",
+    "slug": "arah-calculator",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "arahcalculator",
+    "userInterfaceStyle": "automatic",
+    "primaryColor": "#0F766E",
+    "android": {
+      "package": "com.arah.calculator",
+      "versionCode": 1,
+      "blockedPermissions": [
+        "android.permission.INTERNET",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.VIBRATE"
+      ]
+    },
+    "plugins": [
+      "expo-splash-screen",
+      "expo-system-ui"
+    ],
+    "owner": "ameenumhusah"
+  }
+}
